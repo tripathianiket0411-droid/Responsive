@@ -1,0 +1,428 @@
+@font-face {
+    font-family: display;
+    src: url("SegoeUIVariableStaticDisplay.ttf");
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+main {
+    min-height: 100vh;
+    width: 100%;
+    background: linear-gradient(to top right, #fc0367, #280E4E);
+    /* padding-top: 1rem; */
+    overflow: hidden;
+}
+
+nav {
+    min-height: 10vh;
+    background-color: transparent;
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav .nav1 {
+    width: fit-content;
+    background-color: transparent;
+    
+}
+
+
+
+
+.nav1 img {
+    height: 5rem;
+    width: 100%;
+    object-fit: cover;
+}
+
+nav .nav2 {
+    display: flex;
+    gap: 2vw;
+}
+
+.nav3 i {
+    font-size: 2rem;
+    color: white;
+}
+
+section {
+    min-height: 88.4vh;
+    background-color: transparent;
+    width: 90%;
+    margin: auto;
+    position: relative;
+}
+
+section h1 {
+    font-size: 8rem;
+    color: rgba(245, 245, 245, 0.31);
+    transform: rotate(-90deg);
+    position: absolute;
+    top: 10rem;
+    right: -15.5rem;
+    font-family: display;
+
+}
+
+.nav2 h4 {
+    font-family: display;
+    color: rgba(246, 242, 242, 0.928);
+}
+
+section .icons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    min-height: 15vh;
+    background-color: transparent;
+    width: 5%;
+    gap: 1rem;
+    position: absolute;
+    right: 1rem;
+    top: 8rem;
+}
+
+section i {
+    color: rgb(248, 10, 10);
+    font-size: 1.8rem;
+}
+
+section .scroll {
+    display: flex;
+    transform: rotate(-90deg);
+    position: absolute;
+    top: 8rem;
+    right: 28rem;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.scroll p {
+    color: red;
+    font-size: 1rem;
+}
+
+.scroll h5 {
+    font-size: 1rem;
+    color: white;
+}
+
+section .bottom {
+    background: linear-gradient(to right, #db1b68, #31204bab);
+    backdrop-filter: blur(100px);
+    width: 100%;
+    max-height: 15vw;
+    position: absolute;
+    bottom: 2rem;
+    border-radius: 1rem 2rem;
+    padding: 1vw;
+    display: flex;
+    justify-content: center;
+    gap: 3vw;
+}
+
+section .bottom .img {
+    min-height: inherit;
+    width: 30%;
+    background-color: transparent;
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+section .bottom .img img {
+    width: 100%;
+    height: 100%;
+
+}
+
+
+section .top {
+    width: 100%;
+    min-height: 25vw;
+    background-color: transparent;
+    display: flex;
+
+}
+
+section .top .left {
+    width: 50%;
+    height: inherit;
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5vw;
+}
+
+section .top .right {
+    width: 50%;
+    height: inherit;
+    background-color: transparent;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.right img {
+    height: 35vw;
+}
+
+.left .loggo {
+    overflow: hidden;
+
+}
+
+.loggo img {
+    height: 8vw;
+    width: fit-content;
+    object-fit: contain;
+
+}
+
+.left .loggo .blue-star {
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+    height: 2rem;
+    width: 2rem;
+    color: blue;
+    background-color: blue;
+    position: absolute;
+    top: 1rem;
+    left: 10rem;
+}
+
+.left .loggo .yellow-star {
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+    height: 2rem;
+    width: 2rem;
+    color: blue;
+    background-color: yellow;
+    position: absolute;
+    left: 0.1rem;
+    top: 5rem;
+}
+
+.left p {
+    font-weight: 700;
+    font-size: 1rem;
+    font-family: display;
+}
+
+.left .btn-container {
+    display: flex;
+    gap: 1vw;
+}
+
+.btn-container .play {
+    width: 22%;
+    background: linear-gradient(to right, #e0055d, #eb5803);
+    padding: 0.5vw 1vw;
+    border-radius: 0.5rem;
+    display: flex;
+    align-items: center;
+}
+
+.play i {
+    color: wheat;
+    font-size: 1.5vw;
+    margin-right: 1vw;
+}
+
+.watch i {
+    color: wheat;
+    font-size: 1.5vw;
+    margin-right: 1vw;
+}
+
+.btn-container .watch {
+    width: 24%;
+    /* background: linear-gradient(to right, #e0055d, #eb5803); */
+    padding: 0.5vw 1vw;
+    border-radius: 0.5rem;
+    display: flex;
+    border: 1px solid #b71717;
+    align-items: center;
+}
+
+#game {
+    position: absolute;
+    top: 16rem;
+    left: 15rem;
+
+    font-size: 8rem;
+    font-family: display;
+
+    color: rgba(255, 255, 255, 0.08);
+
+
+}
+
+nav .nav-none{
+  
+    display: none;
+    
+   
+}
+
+
+@media (max-width: 500px) {
+
+    .top {
+        flex-direction: column;
+        gap: 2rem;
+        align-items: center;
+    }
+
+    
+.left .btn-container {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5vw;
+    height: 13vh;
+    background-color: transparent;
+}
+
+    .btn-container .play {
+        width: fit-content;
+        background: linear-gradient(to right, #e0055d, #eb5803);
+        padding: 0.5vw 1vw;
+        border-radius: 0.5rem;
+        display: flex;
+        align-items: center;
+    }
+
+    
+.btn-container .watch {
+    width: fit-content;
+    /* background: linear-gradient(to right, #e0055d, #eb5803); */
+    padding: 0.5vw 1vw;
+    border-radius: 0.5rem;
+    display: flex;
+    border: 1px solid #b71717;
+    align-items: center;
+}
+
+.btn-container .watch i{
+    font-size: 1rem;
+}
+
+.btn-container .play i{
+    font-size: 1rem;
+}
+
+
+    .top .left,
+    .top .right {
+        width: 100%;
+    }
+
+    .right {
+        justify-content: center;
+        align-items: center;
+    }
+
+    .right img {
+        height: 80vw;
+        position: relative;
+        left: 4rem;
+    }
+
+    nav .nav2 {
+        display: none;
+    }
+        
+
+    .nav3 {
+        display: block;
+    }
+
+    .nav1 {
+        height: 1rem;
+    }
+
+    .left .loggo img{
+        margin-top: 2rem;
+        height: 4rem;
+    }
+
+    .left p{
+       font-weight: 400;
+       width: 100%;
+       margin-bottom: 1rem;
+    }
+
+
+    section{
+        margin-top: 15vw;
+       
+    }
+
+
+
+    section .scroll{
+        left: 1rem;
+        transform: rotate(-90deg);
+        top: 9rem;
+    }
+    .scroll p{
+        transform: rotate(-90deg);
+        font-weight: 900;
+        
+    }
+
+    section .bottom{
+        position: static;
+        flex-direction: column;
+        min-height: 60vw;
+        max-height: none;
+        
+    }
+
+    section .bottom .img{
+        width: 100%;
+    }
+
+    section .bottom .img:nth-child(1){
+        width: 100%;
+        margin-top: 1rem;
+        
+
+    }
+
+    nav .nav-none{
+    width: 80vw;
+    height: 6vw;
+    position: absolute;
+    top: 7rem;
+    margin: auto;
+    color: wheat;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    background-color: #3e0d514f;
+    backdrop-filter: blur(200px);
+   
+}
+
+}
+
+@media (max-width:1300px) {
+        .left .loggo .yellow-star{
+        display: none;
+    }
+
+    .left .loggo .blue-star{
+        display: none;
+    }
+}
